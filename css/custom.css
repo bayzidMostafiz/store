@@ -1,0 +1,31 @@
+/* =========================
+Common Css
+============================ */
+
+img{
+    max-width: 100%;
+}
+body{
+    font-family: "GlacialIndifference", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Montserrat", sans-serif;
+}
+p{
+  font-family: "GlacialIndifference", sans-serif;
+  font-size: 18px;
+  line-height: 1;
+}
+
+@font-face {
+    font-family: 'GlacialIndifference';
+    src: url('../assets/fonts/GlacialIndifference-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1200px !important;
+}
+}
